@@ -7,6 +7,14 @@ FEEDS = [
     "https://cointelegraph.com/rss",
     "https://decrypt.co/feed",
     "https://www.theblock.co/rss.xml",
+    "https://blog.huma.finance/rss.xml",
+    "https://huma.finance/blog/",
+    "https://coinmarketcap.com/cmc-ai/huma-finance/latest-updates/",
+    "https://www.coingecko.com/en/coins/huma-finance",
+    "https://www.coinlore.com/coin/huma-finance/news",
+    "https://coinpaprika.com/coin/huma-finance",
+    "https://x.com/humafinance",
+    "https://x.com/HumaFdn",
 ]
 KEYWORDS = ["huma", "huma finance", "humafinance"]
 CUTOFF_HOURS = 48
